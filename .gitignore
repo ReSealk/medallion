@@ -1,0 +1,4 @@
+/target/
+/Medallion
+*.user
+__pycache__/

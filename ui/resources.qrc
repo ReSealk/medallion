@@ -1,0 +1,6 @@
+<RCC><qresource prefix="/">
+  <file alias="logo.svg">../assets/medallion.svg</file>
+  <file>theme.qss</file>
+  <file>up.svg</file>
+  <file>down.svg</file>
+</qresource></RCC>
